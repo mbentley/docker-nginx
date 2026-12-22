@@ -1,5 +1,8 @@
 # mbentley/nginx-php7
 
+> [!WARNING]
+> This image is EOL and is no longer built or updated. It is based on PHP 7.4 (EOL since November 2022) and Alpine 3.15 (EOL since November 2023), so it will not receive security fixes. The image is still available on Docker Hub, but please use [mbentley/nginx-php8](https://hub.docker.com/r/mbentley/nginx-php8) instead.
+
 docker image for nginx + php7-fpm
 based off of mbentley/nginx
 
